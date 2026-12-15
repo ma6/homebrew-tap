@@ -1,8 +1,8 @@
 # Written by scripts/update-cask.sh in github.com/ma6/wortlaut; edit the
 # template there (packaging/homebrew/wortlaut.rb.template), not this file.
 cask "wortlaut" do
-  version "0.3.0"
-  sha256 "488688b8d980cf0f52e710bd41dd497e3a0ae07db2ff40c1190cfc6a474a4286"
+  version "0.4.0"
+  sha256 "1aee0350896d1c5b53ec6b71c4da10ea8c81376e9f763ad88aa4fda50ed915fb"
 
   url "https://github.com/ma6/wortlaut/releases/download/v#{version}/Wortlaut_#{version}_aarch64.dmg"
   name "Wortlaut"
@@ -14,6 +14,8 @@ cask "wortlaut" do
     strategy :github_latest
   end
 
+  # Wortlaut updates itself (#56); brew upgrade leaves it to the app.
+  auto_updates true
   depends_on arch: :arm64
   depends_on macos: :ventura
 
