@@ -1,8 +1,8 @@
 # Written by scripts/update-cask.sh in github.com/ma6/wortlaut; edit the
 # template there (packaging/homebrew/wortlaut.rb.template), not this file.
 cask "wortlaut" do
-  version "0.8.0"
-  sha256 "8293ea3901234abef913127c2a45484cba49d5a0987a930643908cab0797a41c"
+  version "0.8.1"
+  sha256 "4308d1c01860e94e6f2b3288915ac16f20afb40b823ff3b2e89f34e884e9dd4a"
 
   url "https://github.com/ma6/wortlaut/releases/download/v#{version}/Wortlaut_#{version}_aarch64.dmg"
   name "Wortlaut"
