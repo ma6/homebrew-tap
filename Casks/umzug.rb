@@ -1,8 +1,8 @@
 # Written by scripts/update-cask.sh in github.com/ma6/umzug; edit the
 # template there (packaging/homebrew/umzug.rb.template), not this file.
 cask "umzug" do
-  version "0.1.0"
-  sha256 "adb3ca9dcca89ecc4ed7782b567f2360f11e033a2ad22949496f1cc4f5aa271a"
+  version "0.1.1"
+  sha256 "81e6fd4e539f604a1cdf603fffa535d0a49c6131f395c7cb23d4baf57b90a81d"
 
   url "https://github.com/ma6/umzug/releases/download/v#{version}/Umzug_#{version}_aarch64.dmg"
   name "Umzug"
