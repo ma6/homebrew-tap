@@ -1,8 +1,8 @@
 # Written by scripts/update-cask.sh in github.com/ma6/lichtkasten; edit the
 # template there (packaging/homebrew/lichtkasten.rb.template), not this file.
 cask "lichtkasten" do
-  version "0.1.6"
-  sha256 "442b94940cdf685d3cd64fc475e8f7fc379475a37f36e1fc340c9230e5fab43f"
+  version "0.2.0"
+  sha256 "e563877e65f7924fdb445878aa6316dc8a086d64276a887e073eea0787d80e8b"
 
   url "https://github.com/ma6/lichtkasten/releases/download/v#{version}/Lichtkasten_#{version}_aarch64.dmg"
   name "Lichtkasten"
